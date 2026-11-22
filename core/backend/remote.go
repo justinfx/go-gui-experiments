@@ -4,6 +4,7 @@ package backend
 
 import (
 	"gguix/core"
+	"gguix/core/graph"
 	"gguix/core/remote"
 )
 
@@ -18,4 +19,13 @@ func Open(appID string) (core.DataService, core.PrefsStore, error) {
 	}
 	c := remote.New(base, appID)
 	return c, c, nil
+}
+
+// OpenGraph returns a graph client for the same server as Open.
+func OpenGraph() (graph.Service, error) {
+	base, err := baseURL()
+	if err != nil {
+		return nil, err
+	}
+	return graph.NewClient(base), nil
 }

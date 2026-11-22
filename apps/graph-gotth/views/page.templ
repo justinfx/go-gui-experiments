@@ -1,0 +1,132 @@
+package views
+
+import (
+	"strconv"
+
+	"gguix/apps/graph-gotth/components"
+	"gguix/apps/graph-gotth/components/alertdialog"
+	"gguix/apps/graph-gotth/components/button"
+	"gguix/apps/graph-gotth/components/input"
+	"gguix/apps/graph-gotth/components/nativeselect"
+	"gguix/apps/graph-gotth/components/resizable"
+	"gguix/apps/graph-gotth/components/togglegroup"
+)
+
+// themeScript applies the theme before first paint: .dark on <html> for
+// Light/Dark, or from prefers-color-scheme for System.
+const themeScript = `(function(){var h=document.documentElement;function a(){var t=h.dataset.theme;var d=t==='dark'||(t==='system'&&window.matchMedia('(prefers-color-scheme: dark)').matches);h.classList.toggle('dark',d);document.dispatchEvent(new Event('gguix-theme'));}window.__applyTheme=a;a();var m=window.matchMedia('(prefers-color-scheme: dark)');if(m.addEventListener)m.addEventListener('change',a);})();`
+
+// Page is the full HTML document.
+templ Page(vm PageVM) {
+	<!DOCTYPE html>
+	<html lang="en" class={ themeClass(vm.Theme) } data-theme={ vm.Theme }>
+		<head>
+			<meta charset="UTF-8"/>
+			<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+			<title>GGUIX Graph - GoTTH</title>
+			<link rel="stylesheet" href="/assets/css/output.css"/>
+			<link rel="stylesheet" href="/static/vendor/litegraph/litegraph.css"/>
+			@templ.Raw("<script>" + themeScript + "</script>")
+			<script src="/static/htmx/htmx.min.js"></script>
+			@components.Scripts()
+			<script src="/static/vendor/litegraph/litegraph.umd.js"></script>
+			<script src="/static/geom.js"></script>
+			<script src="/static/graph.js" defer></script>
+			<script src="/static/app.js" defer></script>
+			if vm.Bench {
+				@templ.Raw("<script>window.GGUIX_BENCH=true;window.GGUIX_START_MS=" + strconv.FormatInt(vm.StartMs, 10) + ";</script>")
+				<script src="/static/bench.js" defer></script>
+			}
+		</head>
+		<body
+			class="flex h-screen flex-col overflow-hidden bg-background text-foreground"
+			data-desktop={ boolStr(vm.Desktop) }
+			data-size={ vm.Size }
+		>
+			@templ.Raw(`<script id="palettes" type="application/json">` + vm.Palettes + `</script>`)
+			@Toolbar(vm)
+			<div id="main" class="min-h-0 flex-1">
+				@resizable.PanelGroup(resizable.PanelGroupProps{ID: "split", Orientation: resizable.OrientationHorizontal}) {
+					@resizable.Panel(resizable.PanelProps{ID: "canvas-pane", DefaultSize: "70%", MinSize: "30%", Class: "min-w-0 overflow-hidden relative", Style: "overflow:hidden;"}) {
+						<div id="canvas-wrap" class="absolute inset-0">
+							<canvas id="graph" tabindex="0" class="block outline-none"></canvas>
+						</div>
+					}
+					@resizable.Handle(resizable.HandleProps{ID: "divider"})
+					@resizable.Panel(resizable.PanelProps{ID: "panel-pane", DefaultSize: "30%", MinSize: "20%", Class: "min-w-0 border-l"}) {
+						<div id="panel" class="h-full overflow-y-auto">
+							@Empty()
+						</div>
+					}
+				}
+			</div>
+			<div id="statusbar" class="flex h-7 shrink-0 items-center gap-1 border-t px-3 text-xs text-muted-foreground">
+				<span id="sb-counts">0 nodes · 0 links</span>
+				<span>·</span>
+				<span id="sb-zoom">zoom 100%</span>
+				<span>·</span>
+				<span id="sb-sel">nothing selected</span>
+				<span>·</span>
+				<span id="sb-fetch">last fetch - ms</span>
+			</div>
+			@discardDialog()
+		</body>
+	</html>
+}
+
+templ Toolbar(vm PageVM) {
+	<div id="toolbar" class="flex h-12 shrink-0 items-center gap-2 border-b px-3">
+		@togglegroup.ToggleGroup(togglegroup.Props{ID: "size", Variant: togglegroup.VariantOutline, Size: togglegroup.SizeSm, Value: []string{vm.Size}}) {
+			@togglegroup.Item(togglegroup.ItemProps{Value: "small", Attributes: templ.Attributes{"id": "size-small"}}) {
+				Small
+			}
+			@togglegroup.Item(togglegroup.ItemProps{Value: "large", Attributes: templ.Attributes{"id": "size-large"}}) {
+				Large
+			}
+		}
+		@button.Button(button.Props{ID: "fit", Variant: button.VariantOutline, Size: button.SizeSm}) {
+			Fit
+		}
+		<span id="zoom-label" class="w-12 text-right text-sm tabular-nums">100%</span>
+		@input.Input(input.Props{ID: "find", Placeholder: "Find node", Class: "h-8 w-56", Attributes: templ.Attributes{"autocomplete": "off"}})
+		<div class="flex-1"></div>
+		@nativeselect.NativeSelect(nativeselect.Props{ID: "theme", Name: "theme", Size: nativeselect.SizeSm}) {
+			@nativeselect.Option(nativeselect.OptionProps{Value: "system", Selected: vm.Theme == "system"}) {
+				System
+			}
+			@nativeselect.Option(nativeselect.OptionProps{Value: "light", Selected: vm.Theme == "light"}) {
+				Light
+			}
+			@nativeselect.Option(nativeselect.OptionProps{Value: "dark", Selected: vm.Theme == "dark"}) {
+				Dark
+			}
+		}
+	</div>
+}
+
+templ discardDialog() {
+	@alertdialog.AlertDialog(alertdialog.Props{ID: "confirm-dialog"}) {
+		<button class="hidden" id="confirm-trigger" { alertdialog.Trigger(ctx)... }></button>
+		@alertdialog.Content() {
+			@alertdialog.Header() {
+				@alertdialog.Title() {
+					Discard unsaved changes?
+				}
+			}
+			@alertdialog.Footer() {
+				@alertdialog.Cancel(alertdialog.CancelProps{Attributes: templ.Attributes{"id": "confirm-cancel"}}) {
+					Cancel
+				}
+				@alertdialog.Action(alertdialog.ActionProps{Attributes: closeAttrs("confirm-dialog", "confirm-discard")}) {
+					Discard
+				}
+			}
+		}
+	}
+}
+
+func closeAttrs(dialogID, id string) templ.Attributes {
+	a := alertdialog.CloseFor(dialogID)
+	a["id"] = id
+	return a
+}

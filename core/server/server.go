@@ -8,6 +8,7 @@
 //	GET  /api/prefs/{app}                                    -> core.Prefs
 //	PUT  /api/prefs/{app}                                    -> 204
 //	GET  /api/host?app=                                      -> host.Info (source "server-process")
+//	GET  /api/graph?size=small|large, GET|PUT /api/graph/nodes/{id} -> see gguix/core/graph
 //	GET  /*                                                  -> static files (index.html fallback)
 package server
 
@@ -27,6 +28,7 @@ import (
 	"sync"
 
 	"gguix/core"
+	"gguix/core/graph"
 	"gguix/core/host"
 	"gguix/core/prefs"
 )
@@ -44,6 +46,9 @@ func Handler(svc core.DataService, staticDir string) http.Handler {
 	mux.HandleFunc("GET /api/prefs/{app}", s.loadPrefs)
 	mux.HandleFunc("PUT /api/prefs/{app}", s.savePrefs)
 	mux.HandleFunc("GET /api/host", s.host)
+	gh := graph.Handler(graph.NewMemory(graph.DefaultOptions()))
+	mux.Handle("/api/graph", gh)
+	mux.Handle("/api/graph/", gh)
 	if staticDir != "" {
 		mux.Handle("/", spa(staticDir))
 	}

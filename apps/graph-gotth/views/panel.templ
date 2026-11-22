@@ -1,0 +1,146 @@
+package views
+
+import (
+	"gguix/apps/graph-gotth/components/button"
+	"gguix/apps/graph-gotth/components/checkbox"
+	"gguix/apps/graph-gotth/components/input"
+	"gguix/apps/graph-gotth/components/label"
+	"gguix/apps/graph-gotth/components/nativeselect"
+	"gguix/apps/graph-gotth/components/textarea"
+	"gguix/core/graph"
+)
+
+// Empty is the panel with nothing selected.
+templ Empty() {
+	<div id="panel-empty" class="p-4 text-sm text-muted-foreground">Select a node.</div>
+}
+
+// Loading is the header shown while Detail is in flight (also built by
+// app.js on selection, so it shows without a round trip).
+templ Loading(kind string, id int64) {
+	<div class="p-4">
+		<div class="text-sm font-semibold">{ kind } · { i64(id) }</div>
+		<div class="mt-2 text-sm text-muted-foreground">Loading…</div>
+	</div>
+}
+
+templ fieldError(msg string) {
+	if msg != "" {
+		<p class="text-xs text-destructive" data-slot="field-error">{ msg }</p>
+	}
+}
+
+templ row(lbl, forID string) {
+	<div class="flex flex-col gap-1.5">
+		@label.Label(label.Props{For: forID}) {
+			{ lbl }
+		}
+		{ children... }
+	</div>
+}
+
+templ readOnly(lbl, val, id string) {
+	<div class="flex items-center justify-between text-sm">
+		<span class="text-muted-foreground">{ lbl }</span>
+		<span id={ id } class="tabular-nums">{ val }</span>
+	</div>
+}
+
+// Panel is the properties form for one node. The data-* attributes tell
+// app.js which node the reply belongs to and what to update on the canvas.
+templ Panel(vm PanelVM) {
+	<form
+		id="props"
+		class="flex flex-col gap-4 p-4"
+		data-id={ i64(vm.D.ID) }
+		data-title={ vm.D.Title }
+		data-status={ string(vm.D.Status) }
+		data-ms={ ftoa(vm.FetchMs) }
+		data-dirty={ boolStr(vm.Dirty) }
+		data-saved={ boolStr(vm.Saved) }
+		autocomplete="off"
+	>
+		<div class="text-sm font-semibold">{ vm.D.Kind } · { i64(vm.D.ID) }</div>
+		@row("Title", "f-title") {
+			@input.Input(input.Props{ID: "f-title", Name: "title", Value: vm.Title, Attributes: invalid(vm.Errors["title"])})
+			@fieldError(vm.Errors["title"])
+		}
+		@row("Status", "f-status") {
+			@nativeselect.NativeSelect(nativeselect.Props{ID: "f-status", Name: "status", Class: "w-full"}) {
+				for _, s := range graph.AllStatuses {
+					@nativeselect.Option(nativeselect.OptionProps{Value: string(s), Selected: vm.Status == string(s)}) {
+						{ string(s) }
+					}
+				}
+			}
+			@fieldError(vm.Errors["status"])
+		}
+		for i, p := range vm.Params {
+			@paramRow(p, i)
+		}
+		<div class="flex flex-col gap-1.5 border-t pt-3">
+			@readOnly("Upstream", itoa(vm.D.Upstream), "f-upstream")
+			@readOnly("Downstream", itoa(vm.D.Downstream), "f-downstream")
+			@readOnly("Cook time", graph.FormatCookMs(vm.D.CookMs), "f-cook")
+			@readOnly("Updated", vm.Updated(), "f-updated")
+		</div>
+		@row("Notes", "f-notes") {
+			@textarea.Textarea(textarea.Props{ID: "f-notes", Name: "notes", Value: vm.Notes, Rows: 3, Class: "min-h-0 resize-none field-sizing-fixed", Attributes: invalid(vm.Errors["notes"])})
+			@fieldError(vm.Errors["notes"])
+		}
+		<div class="flex items-center gap-2">
+			@button.Button(button.Props{ID: "save", Type: button.TypeSubmit, Disabled: !vm.Dirty}) {
+				Save
+			}
+			@button.Button(button.Props{ID: "revert", Variant: button.VariantOutline, Disabled: !vm.Dirty, Type: button.TypeButton}) {
+				Revert
+			}
+			<span id="dirty" class={ "text-sm text-muted-foreground", templ.KV("hidden", !vm.Dirty) }>Unsaved changes</span>
+		</div>
+	</form>
+}
+
+templ paramRow(p ParamVM, i int) {
+	{{ id := "p-" + itoa(i) }}
+	@row(p.Name, id) {
+		switch p.Type {
+			case graph.ParamFloat:
+				<div class="flex items-center gap-2" data-float>
+					<input type="range" class="flex-1 accent-primary" min={ ftoa(p.Min) } max={ ftoa(p.Max) } step="any" value={ p.Value } data-slider-for={ id } aria-label={ p.Name + " slider" }/>
+					@input.Input(input.Props{ID: id, Name: "p:" + p.Name, Value: p.Value, Class: "w-24", Attributes: invalid(p.Error)})
+				</div>
+			case graph.ParamInt:
+				@input.Input(input.Props{ID: id, Name: "p:" + p.Name, Type: "number", Value: p.Value, Attributes: merge(invalid(p.Error), templ.Attributes{"step": "1", "min": ftoa(p.Min), "max": ftoa(p.Max)})})
+			case graph.ParamBool:
+				<input type="hidden" name={ "p:" + p.Name } value="false"/>
+				<div>
+					@checkbox.Checkbox(checkbox.Props{ID: id, Name: "p:" + p.Name, Value: "true", DefaultChecked: p.Value == "true"})
+				</div>
+			case graph.ParamEnum:
+				@nativeselect.NativeSelect(nativeselect.Props{ID: id, Name: "p:" + p.Name, Class: "w-full"}) {
+					for _, o := range p.Options {
+						@nativeselect.Option(nativeselect.OptionProps{Value: o, Selected: p.Value == o}) {
+							{ o }
+						}
+					}
+				}
+			default:
+				@input.Input(input.Props{ID: id, Name: "p:" + p.Name, Value: p.Value, Attributes: invalid(p.Error)})
+		}
+		@fieldError(p.Error)
+	}
+}
+
+func invalid(msg string) templ.Attributes {
+	if msg == "" {
+		return templ.Attributes{}
+	}
+	return templ.Attributes{"aria-invalid": "true"}
+}
+
+func merge(a, b templ.Attributes) templ.Attributes {
+	for k, v := range b {
+		a[k] = v
+	}
+	return a
+}

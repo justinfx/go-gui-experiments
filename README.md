@@ -34,6 +34,7 @@ Variants, used for follow-up questions:
 | `tools/` | `mkbrief` and `loc` |
 | `results/` | Raw metrics, notes and reports, see below |
 | `addenda/` | Options suggested after the article, tested the same way (also on the [wiki](https://github.com/justinfx/go-gui-experiments/wiki)) |
+| `comparisons/` | One demanding feature tested across several stacks, starting with a node graph (also on the wiki) |
 
 ## How the apps were built
 

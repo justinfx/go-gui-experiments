@@ -1,0 +1,7 @@
+{
+  "name": "GGUIX-graph-mygoui",
+  "identifier": "com.example.gguixgraphmygoui",
+  "version": "0.1.0",
+  "out": "build",
+  "webview": false
+}
