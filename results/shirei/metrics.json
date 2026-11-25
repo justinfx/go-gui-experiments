@@ -1,0 +1,641 @@
+{
+  "app": "shirei",
+  "artifacts": {
+    "bench": {
+      "binary": {
+        "mtime": "2026-11-25T07:20:59.811299+00:00",
+        "path": "apps/shirei/bin/gguix-shirei",
+        "sha256": "c739080e99426d84b1f02466a671132fa6a482fc6af5fcf45f807764222580d6",
+        "size": 13558370
+      },
+      "build": {
+        "rc": 0,
+        "secs": 0.23
+      }
+    },
+    "cold_build": {
+      "binary": {
+        "mtime": "2026-11-25T07:20:50.356696+00:00",
+        "path": "apps/shirei/bin/gguix-shirei",
+        "sha256": "c739080e99426d84b1f02466a671132fa6a482fc6af5fcf45f807764222580d6",
+        "size": 13558370
+      }
+    },
+    "idle_rss": {
+      "binary": {
+        "mtime": "2026-11-25T07:20:51.767447+00:00",
+        "path": "apps/shirei/bin/gguix-shirei",
+        "sha256": "c739080e99426d84b1f02466a671132fa6a482fc6af5fcf45f807764222580d6",
+        "size": 13558370
+      }
+    },
+    "incremental": {
+      "binary": {
+        "mtime": "2026-11-25T07:20:51.536871+00:00",
+        "path": "apps/shirei/bin/gguix-shirei",
+        "sha256": "c739080e99426d84b1f02466a671132fa6a482fc6af5fcf45f807764222580d6",
+        "size": 13558370
+      }
+    },
+    "sizes": {
+      "binary": {
+        "mtime": "2026-11-25T07:20:51.536871+00:00",
+        "path": "apps/shirei/bin/gguix-shirei",
+        "sha256": "c739080e99426d84b1f02466a671132fa6a482fc6af5fcf45f807764222580d6",
+        "size": 13558370
+      }
+    }
+  },
+  "bench": {
+    "errors": [],
+    "events_seen": [
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ]
+    ],
+    "launch": "bin/gguix-shirei (direct, after one make build)",
+    "memory": {
+      "peak_process_tree_mb": {
+        "max": 362.6,
+        "median": 362.1
+      },
+      "peak_total_mb": {
+        "max": 362.6,
+        "median": 362.1
+      },
+      "peak_webkit_mb": {
+        "max": 0.0,
+        "median": 0.0
+      }
+    },
+    "runs": 5,
+    "summary": {
+      "cards_scroll": {
+        "max_gap_ms": {
+          "max": 16.7,
+          "median": 16.7,
+          "min": 16.7,
+          "n": 5
+        },
+        "p95_gap_ms": {
+          "max": 16.4,
+          "median": 16,
+          "min": 15.6,
+          "n": 5
+        },
+        "placeholder_steps": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 5
+        },
+        "switch_ms": {
+          "max": 133.4,
+          "median": 133.3,
+          "min": 133.2,
+          "n": 5
+        },
+        "total_ms": {
+          "max": 6700,
+          "median": 6700,
+          "min": 6699.9,
+          "n": 5
+        }
+      },
+      "export": {
+        "max_gap_ms": {
+          "max": 16.7,
+          "median": 16.6,
+          "min": 16.3,
+          "n": 5
+        },
+        "ms": {
+          "max": 533.3,
+          "median": 533.3,
+          "min": 516.6,
+          "n": 5
+        },
+        "p95_gap_ms": {
+          "max": 16.6,
+          "median": 16.6,
+          "min": 16.2,
+          "n": 5
+        },
+        "rows": {
+          "max": 49898,
+          "median": 49898,
+          "min": 49898,
+          "n": 5
+        }
+      },
+      "jump": {
+        "ms": {
+          "max": 100.1,
+          "median": 90.5,
+          "min": 85.7,
+          "n": 5
+        }
+      },
+      "ready": {
+        "ms": {
+          "max": 281.7,
+          "median": 269.4,
+          "min": 260.4,
+          "n": 5
+        }
+      },
+      "scroll": {
+        "max_gap_ms": {
+          "max": 23.7,
+          "median": 16.7,
+          "min": 16.6,
+          "n": 5
+        },
+        "p95_gap_ms": {
+          "max": 16.6,
+          "median": 15.7,
+          "min": 15.6,
+          "n": 5
+        },
+        "placeholder_steps": {
+          "max": 0,
+          "median": 0,
+          "min": 0,
+          "n": 5
+        },
+        "total_ms": {
+          "max": 6699.9,
+          "median": 6699.9,
+          "min": 6692,
+          "n": 5
+        }
+      },
+      "search": {
+        "ms": {
+          "max": 76.7,
+          "median": 69.4,
+          "min": 68.4,
+          "n": 5
+        },
+        "total": {
+          "max": 49898,
+          "median": 49898,
+          "min": 49898,
+          "n": 5
+        }
+      },
+      "sort": {
+        "ms": {
+          "max": 266.7,
+          "median": 266.7,
+          "min": 266.7,
+          "n": 5
+        }
+      }
+    }
+  },
+  "cgoprobe": {
+    "rc": 0,
+    "results": [
+      {
+        "reason": "built with cgo checksum, headless frame rendered",
+        "result": "PASS",
+        "target": "desktop"
+      },
+      {
+        "reason": "/usr/local/go/src/os/user/lookup.go:22:41: undefined: current",
+        "result": "FAIL",
+        "target": "web"
+      },
+      {
+        "reason": "(built without cgoprobe)",
+        "result": "PASS",
+        "target": "web-remote-client"
+      },
+      {
+        "reason": "",
+        "result": "PASS",
+        "target": "web-remote-server"
+      }
+    ],
+    "secs": 4.24
+  },
+  "cold_build": {
+    "rc": 0,
+    "secs": 5.49
+  },
+  "cross": {
+    "cross-linux": {
+      "rc": 0,
+      "secs": 1.15,
+      "status": "PASS",
+      "tail": "mkdir -p bin\nGOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -o bin/gguix-shirei-linux-amd64 . && ls -l bin/gguix-shirei-linux-amd64\n-rwxr-xr-x@ 1 user  staff  18361187 Nov 25 20:22 bin/gguix-shirei-linux-amd64"
+    },
+    "cross-windows": {
+      "rc": 0,
+      "secs": 1.04,
+      "status": "PASS",
+      "tail": "mkdir -p bin\nGOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -o bin/gguix-shirei.exe . && ls -l bin/gguix-shirei.exe\n-rwxr-xr-x@ 1 user  staff  14374912 Nov 25 20:22 bin/gguix-shirei.exe"
+    }
+  },
+  "idle_rss": {
+    "process_tree_mb": 351.5,
+    "total_mb": 351.5,
+    "webkit_mb": 0.0
+  },
+  "incremental_build": {
+    "BuildMarker": {
+      "marker_changed": true,
+      "rc": 0,
+      "secs": 0.59
+    }
+  },
+  "loc": {
+    "app": "shirei",
+    "build_tagged_files": 2,
+    "by_category": {
+      "bench": 43,
+      "desktop": 191,
+      "shared": 1688,
+      "test": 322,
+      "web": 80
+    },
+    "by_category_language": {
+      "bench": {
+        "go": 43
+      },
+      "desktop": {
+        "go": 173,
+        "make": 18
+      },
+      "shared": {
+        "go": 1653,
+        "make": 35
+      },
+      "test": {
+        "go": 322
+      },
+      "web": {
+        "go": 68,
+        "make": 12
+      }
+    },
+    "by_language": {
+      "go": 2259,
+      "make": 65
+    },
+    "custom_rendering_lines": 118,
+    "dual_target_overhead_lines": 271,
+    "dual_target_overhead_pct": 13.8,
+    "excluded_generated_lines": {},
+    "excluded_vendored_lines": {},
+    "files": 14,
+    "inline_marker_blocks": 3,
+    "longest_go_func": "form.go:detailForm",
+    "longest_go_func_lines": 147
+  },
+  "plain_go_build_from_clean": {
+    "rc": 0,
+    "secs": 0.61,
+    "tail": ""
+  },
+  "provenance": {
+    "app_tree": {
+      "files": 18,
+      "sha256": "f0141ea2364805de8a617d90239bb71f785125707df298a1668ebe55e6f67f99"
+    },
+    "core_tree": {
+      "files": 47,
+      "sha256": "e03191fa53a931fb8764868a778207f2acd0738e199df5978d781ad608ab12b4"
+    },
+    "gguix_env_inherited": {},
+    "gguix_env_passed": {
+      "GGUIX_DPR": "2"
+    },
+    "gguix_env_scrubbed": [],
+    "recorded_at": "2026-11-25T07:23:30.325459+00:00"
+  },
+  "sizes": {
+    "binary_bytes": 13558370,
+    "package": {
+      "rc": 2,
+      "secs": 0.88
+    }
+  },
+  "step_secs": {
+    "bench": 81.4,
+    "cgoprobe": 4.5,
+    "cold_build": 5.9,
+    "cross": 2.2,
+    "idle_rss": 7.1,
+    "incremental": 1.2,
+    "loc": 0.3,
+    "plain_build": 0.6,
+    "sizes": 0.9,
+    "tests": 2.3,
+    "toolchain": 10.0,
+    "web": 47.4
+  },
+  "step_times": {
+    "bench": {
+      "end": "2026-11-25T07:22:20.940764+00:00",
+      "start": "2026-11-25T07:20:59.579388+00:00"
+    },
+    "cgoprobe": {
+      "end": "2026-11-25T07:22:27.714570+00:00",
+      "start": "2026-11-25T07:22:23.225480+00:00"
+    },
+    "cold_build": {
+      "end": "2026-11-25T07:20:50.366187+00:00",
+      "start": "2026-11-25T07:20:44.498183+00:00"
+    },
+    "cross": {
+      "end": "2026-11-25T07:22:29.909715+00:00",
+      "start": "2026-11-25T07:22:27.714864+00:00"
+    },
+    "idle_rss": {
+      "end": "2026-11-25T07:20:59.579001+00:00",
+      "start": "2026-11-25T07:20:52.436419+00:00"
+    },
+    "incremental": {
+      "end": "2026-11-25T07:20:51.546936+00:00",
+      "start": "2026-11-25T07:20:50.366522+00:00"
+    },
+    "loc": {
+      "end": "2026-11-25T07:23:30.637223+00:00",
+      "start": "2026-11-25T07:23:30.335917+00:00"
+    },
+    "plain_build": {
+      "end": "2026-11-25T07:20:44.497989+00:00",
+      "start": "2026-11-25T07:20:43.855812+00:00"
+    },
+    "sizes": {
+      "end": "2026-11-25T07:20:52.436221+00:00",
+      "start": "2026-11-25T07:20:51.547246+00:00"
+    },
+    "tests": {
+      "end": "2026-11-25T07:22:23.225174+00:00",
+      "start": "2026-11-25T07:22:20.942049+00:00"
+    },
+    "toolchain": {
+      "end": "2026-11-25T07:20:43.855572+00:00",
+      "start": "2026-11-25T07:20:33.901385+00:00"
+    },
+    "web": {
+      "end": "2026-11-25T07:23:17.345643+00:00",
+      "start": "2026-11-25T07:22:29.910158+00:00"
+    }
+  },
+  "tests": {
+    "line": {
+      "failed": 0,
+      "not_feasible": 0,
+      "passed": 13
+    },
+    "rc": 0,
+    "secs": 2.28
+  },
+  "toolchain": {
+    "make_deps_warm": {
+      "rc": 0,
+      "secs": 9.95
+    }
+  },
+  "warm_noop_build": {
+    "rc": 0,
+    "secs": 0.22
+  },
+  "web": {
+    "bench-web": {
+      "browser_frames": {
+        "cards_scroll": {
+          "frames": 402,
+          "max_gap_ms": 83.3,
+          "p95_gap_ms": 16.8,
+          "window_ms": 6754.6
+        },
+        "scroll": {
+          "frames": 402,
+          "max_gap_ms": 50,
+          "p95_gap_ms": 16.8,
+          "window_ms": 6911.5
+        }
+      },
+      "bundle_dir_kb": 15456,
+      "chrome_version": "158.0.8127.88",
+      "console_errors": [],
+      "dpr": 2,
+      "engine": "chrome",
+      "events": {
+        "cards_scroll": {
+          "max_gap_ms": 66.5,
+          "p95_gap_ms": 15.6,
+          "placeholder_steps": 0,
+          "switch_ms": 133.7,
+          "total_ms": 6754.6
+        },
+        "done": {},
+        "export": {
+          "max_gap_ms": 57,
+          "ms": 578.8,
+          "p95_gap_ms": 50.6,
+          "rows": 49898
+        },
+        "jump": {
+          "ms": 88.7
+        },
+        "ready": {
+          "ms": 932.9
+        },
+        "scroll": {
+          "max_gap_ms": 32.6,
+          "p95_gap_ms": 13.5,
+          "placeholder_steps": 0,
+          "total_ms": 6911.5
+        },
+        "search": {
+          "ms": 88.2,
+          "total": 49898
+        },
+        "sort": {
+          "ms": 738.8
+        }
+      },
+      "initial_transfer_kb": 4246,
+      "memory_sampling_error": null,
+      "peak_dom_nodes": 49,
+      "peak_gpu_rss_mb": 104.5,
+      "peak_js_heap_mb": 38.4,
+      "peak_renderer_rss_mb": 663.5,
+      "provenance": {
+        "bundle_sha256": {
+          "embed.js": "033b49adf9d3cf6407d3bca511e7bfae360de2c384b311906f441109cc83e83e",
+          "main.wasm": "9be56203d606e0ca37332da12b590e0b69b2f393c5774ee319dae592f894597e",
+          "wasm_exec.js": "0c949f4996f9a89698e4b5c586de32249c3b69b7baadb64d220073cc04acba14"
+        },
+        "ended": "2026-11-25T07:22:54.619498+00:00",
+        "index_html_sha256": "39d65388a59e80f774572eb0bfa602fc06dafca1f9804b592c38f108ce871994",
+        "served_dir": "apps/shirei/bin/web",
+        "started": "2026-11-25T07:22:30.130992+00:00"
+      },
+      "renderer_pids": [
+        21920,
+        21921,
+        21919
+      ],
+      "server_ready_secs": 1.51,
+      "timed_out": false,
+      "url": "http://localhost:8097/?bench=1",
+      "viewport": {
+        "height": 800,
+        "width": 1280
+      },
+      "wall_ms": 16527,
+      "wasm_files": {
+        "main.wasm": {
+          "gzip_kb": 4099,
+          "raw_kb": 15421
+        }
+      }
+    },
+    "web-remote": {
+      "browser_frames": {
+        "cards_scroll": {
+          "frames": 402,
+          "max_gap_ms": 50,
+          "p95_gap_ms": 17,
+          "window_ms": 6754.5
+        },
+        "scroll": {
+          "frames": 402,
+          "max_gap_ms": 50,
+          "p95_gap_ms": 16.8,
+          "window_ms": 7030.3
+        }
+      },
+      "bundle_dir_kb": 20576,
+      "chrome_version": "158.0.8127.88",
+      "console_errors": [],
+      "dpr": 2,
+      "engine": "chrome",
+      "events": {
+        "cards_scroll": {
+          "max_gap_ms": 59.8,
+          "p95_gap_ms": 15.6,
+          "placeholder_steps": 0,
+          "switch_ms": 144.3,
+          "total_ms": 6754.5
+        },
+        "done": {},
+        "export": {
+          "max_gap_ms": 29.6,
+          "ms": 648,
+          "p95_gap_ms": 14.4,
+          "rows": 49898
+        },
+        "jump": {
+          "ms": 98.5
+        },
+        "ready": {
+          "ms": 535.8
+        },
+        "scroll": {
+          "max_gap_ms": 16,
+          "p95_gap_ms": 13,
+          "placeholder_steps": 0,
+          "total_ms": 7030.3
+        },
+        "search": {
+          "ms": 86.4,
+          "total": 49898
+        },
+        "sort": {
+          "ms": 271.7
+        }
+      },
+      "initial_transfer_kb": 5451,
+      "memory_sampling_error": null,
+      "peak_dom_nodes": 49,
+      "peak_gpu_rss_mb": 104.7,
+      "peak_js_heap_mb": 31.7,
+      "peak_renderer_rss_mb": 598.9,
+      "provenance": {
+        "bundle_sha256": {
+          "embed.js": "033b49adf9d3cf6407d3bca511e7bfae360de2c384b311906f441109cc83e83e",
+          "main.wasm": "318c7955159bb87b661d4aa5d84a87307b5dbd40f06e7872bf9095edd4a7a306",
+          "wasm_exec.js": "0c949f4996f9a89698e4b5c586de32249c3b69b7baadb64d220073cc04acba14"
+        },
+        "ended": "2026-11-25T07:23:17.345358+00:00",
+        "index_html_sha256": "39d65388a59e80f774572eb0bfa602fc06dafca1f9804b592c38f108ce871994",
+        "served_dir": "apps/shirei/bin/web",
+        "started": "2026-11-25T07:22:54.837705+00:00"
+      },
+      "renderer_pids": [
+        22935,
+        22936,
+        22934
+      ],
+      "server_ready_secs": 1.01,
+      "timed_out": false,
+      "url": "http://localhost:8097/?bench=1",
+      "viewport": {
+        "height": 800,
+        "width": 1280
+      },
+      "wall_ms": 15729,
+      "wasm_files": {
+        "main.wasm": {
+          "gzip_kb": 5239,
+          "raw_kb": 20543
+        }
+      }
+    }
+  }
+}

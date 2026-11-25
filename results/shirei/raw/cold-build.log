@@ -1,0 +1,4 @@
+$ ['make', 'build']
+(rc=0, 5.49s)
+mkdir -p bin
+CGO_ENABLED=0 go build -o bin/gguix-shirei .

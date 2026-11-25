@@ -1,0 +1,6 @@
+$ ['make', 'cgoprobe']
+(rc=0, 4.24s)
+CGOPROBE desktop PASS built with cgo checksum, headless frame rendered
+CGOPROBE web FAIL /usr/local/go/src/os/user/lookup.go:22:41: undefined: current
+CGOPROBE web-remote-client PASS (built without cgoprobe)
+CGOPROBE web-remote-server PASS

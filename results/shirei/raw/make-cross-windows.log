@@ -1,0 +1,5 @@
+$ ['make', 'cross-windows']
+(rc=0, 1.04s)
+mkdir -p bin
+GOOS=windows GOARCH=amd64 CGO_ENABLED=0 go build -o bin/gguix-shirei.exe . && ls -l bin/gguix-shirei.exe
+-rwxr-xr-x@ 1 user  staff  14374912 Nov 25 20:22 bin/gguix-shirei.exe

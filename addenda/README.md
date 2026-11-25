@@ -12,6 +12,7 @@ measured with the same harness, then compared with the article's results.
 | [NSGo](nsgo.md) | MyGo native UI, go-gui, Fyne, Cogent | yes on the desktop; the browser shows loading rows on fast scrolls | not needed, any desktop | both (native controls, DOM in the browser) |
 | [IUP-Go](iupgo.md) | MIQT, MyGo native UI, NSGo, Fyne | yes with its drawn grid (plain look); the native table stutters | yes by default; or a prebuilt C library | both, but the browser build needs Emscripten |
 | [Gophics](gophics.md) | MyGo native UI, NSGo, go-gui, Fyne | yes, desktop and browser, no loading rows | not needed, any desktop | both, self-drawn everywhere; browser needs WebGPU |
+| [Shirei](shirei.md) | MyGo native UI, NSGo, Gophics, go-gui | yes, desktop and browser, no loading rows | not needed, any desktop | both, self-drawn everywhere, immediate mode; nothing native on the desktop |
 
 To add one: build it from a brief, collect everything in
 `briefs/ADDENDUM_RESULTS_CHECKLIST.md`, write the page from

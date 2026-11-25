@@ -1,0 +1,12 @@
+GGUIX_METRIC {"event":"ready","ms":272.4}
+2026-11-25 20:21:32.308 gguix-shirei[21193:40716042] NSKeyBindingManager: Bad key binding selector for '^/' = 'noop'
+2026-11-25 20:21:32.308 gguix-shirei[21193:40716042] NSKeyBindingManager: Bad key binding selector for '@' = 'noop'
+2026-11-25 20:21:32.308 gguix-shirei[21193:40716042] NSKeyBindingManager: Bad key binding selector for '@' = 'noop'
+2026-11-25 20:21:32.308 gguix-shirei[21193:40716042] NSKeyBindingManager: Bad key binding selector for '@' = 'noop'
+GGUIX_METRIC {"event":"jump","ms":85.7}
+GGUIX_METRIC {"event":"scroll","max_gap_ms":16.7,"p95_gap_ms":15.7,"placeholder_steps":0,"total_ms":6692}
+GGUIX_METRIC {"event":"cards_scroll","max_gap_ms":16.7,"p95_gap_ms":16.4,"placeholder_steps":0,"switch_ms":133.2,"total_ms":6700}
+GGUIX_METRIC {"event":"sort","ms":266.7}
+GGUIX_METRIC {"event":"search","ms":76.7,"total":49898}
+GGUIX_METRIC {"event":"export","max_gap_ms":16.6,"ms":516.6,"p95_gap_ms":16.3,"rows":49898}
+GGUIX_METRIC {"event":"done"}

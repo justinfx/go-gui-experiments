@@ -1,0 +1,5 @@
+$ ['make', 'cross-linux']
+(rc=0, 1.15s)
+mkdir -p bin
+GOOS=linux GOARCH=amd64 CGO_ENABLED=0 go build -o bin/gguix-shirei-linux-amd64 . && ls -l bin/gguix-shirei-linux-amd64
+-rwxr-xr-x@ 1 user  staff  18361187 Nov 25 20:22 bin/gguix-shirei-linux-amd64

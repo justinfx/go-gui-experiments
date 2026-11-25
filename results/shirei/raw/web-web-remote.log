@@ -1,0 +1,84 @@
+$ ['node', '~/src/go_gui_experiments/bench/web.mjs', 'http://localhost:8097/?bench=1', '300000']
+(rc=0, 16.6s)
+{
+  "url": "http://localhost:8097/?bench=1",
+  "wall_ms": 15729,
+  "timed_out": false,
+  "initial_transfer_kb": 5451,
+  "engine": "chrome",
+  "chrome_version": "158.0.8127.88",
+  "dpr": 2,
+  "viewport": {
+    "width": 1280,
+    "height": 800
+  },
+  "peak_js_heap_mb": 31.7,
+  "peak_renderer_rss_mb": 598.9,
+  "renderer_pids": [
+    22935,
+    22936,
+    22934
+  ],
+  "peak_gpu_rss_mb": 104.7,
+  "memory_sampling_error": null,
+  "peak_dom_nodes": 49,
+  "browser_frames": {
+    "scroll": {
+      "frames": 402,
+      "window_ms": 7030.3,
+      "max_gap_ms": 50,
+      "p95_gap_ms": 16.8
+    },
+    "cards_scroll": {
+      "frames": 402,
+      "window_ms": 6754.5,
+      "max_gap_ms": 50,
+      "p95_gap_ms": 17
+    }
+  },
+  "metrics": [
+    {
+      "event": "ready",
+      "ms": 535.8
+    },
+    {
+      "event": "jump",
+      "ms": 98.5
+    },
+    {
+      "event": "scroll",
+      "max_gap_ms": 16,
+      "p95_gap_ms": 13,
+      "placeholder_steps": 0,
+      "total_ms": 7030.3
+    },
+    {
+      "event": "cards_scroll",
+      "max_gap_ms": 59.8,
+      "p95_gap_ms": 15.6,
+      "placeholder_steps": 0,
+      "switch_ms": 144.3,
+      "total_ms": 6754.5
+    },
+    {
+      "event": "sort",
+      "ms": 271.7
+    },
+    {
+      "event": "search",
+      "ms": 86.4,
+      "total": 49898
+    },
+    {
+      "event": "export",
+      "max_gap_ms": 29.6,
+      "ms": 648,
+      "p95_gap_ms": 14.4,
+      "rows": 49898
+    },
+    {
+      "event": "done"
+    }
+  ],
+  "console_errors": []
+}

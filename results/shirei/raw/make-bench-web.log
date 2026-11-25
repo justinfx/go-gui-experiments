@@ -1,0 +1,14 @@
+mkdir -p bin/web
+~/go/bin/shirei_web -webcompiler=go -o bin/web .
+shirei_web: compiler=go building . → bin/web/main.wasm
+shirei_web: compiler=go wasm=15.79 MB
+shirei_web: wrote static site to bin/web
+  bin/web/index.html
+  bin/web/wasm_exec.js
+  bin/web/main.wasm
+  bin/web/.headers
+  bin/web/embed.js
+open http://localhost:8097/?bench=1
+cd ../../core && go run ./cmd/server -static ../apps/shirei/bin/web -addr :8097
+2026/11/25 20:22:31 gguix server on :8097 (rows=1000000 latency=50ms cgoprobe=false static="../apps/shirei/bin/web")
+make: *** [bench-web] Terminated: 15

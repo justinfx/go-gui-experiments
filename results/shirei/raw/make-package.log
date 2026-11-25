@@ -1,0 +1,12 @@
+$ ['make', 'package']
+(rc=2, 0.88s)
+mkdir -p bin
+CGO_ENABLED=0 go build -o bin/gguix-shirei .
+UNSUPPORTED: shirei_bundle macOS self-dist requires a Developer ID Application signing identity
+build dir: ~/Library/Caches/shirei/bundle-macos/GGUIX-shirei-1795591251
+arch: arm64 ([arm64])
+outputs: self-dist=true app-store=false
+— go build GOOS=darwin GOARCH=arm64 (.)
+assembled ~/Library/Caches/shirei/bundle-macos/GGUIX-shirei-1795591251/GGUIX-shirei.app (category public.app-category.utilities)
+shirei_bundle: no Developer ID Application identity in keychain
+make: *** [package] Error 3

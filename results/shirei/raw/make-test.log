@@ -1,0 +1,17 @@
+$ ['make', 'test']
+(rc=0, 2.28s)
+--- PASS: TestT1_StartAndLoad (0.06s)
+--- PASS: TestT2_Sort (0.01s)
+--- PASS: TestT3_Search (0.27s)
+--- PASS: TestT4_Selection (0.01s)
+--- PASS: TestT5_Validation (0.01s)
+--- PASS: TestT6_Save (0.01s)
+--- PASS: TestT7_ThemePrefs (0.52s)
+--- PASS: TestT8_ExportCancel (0.15s)
+--- PASS: TestT9_DirtyGuard (0.03s)
+--- PASS: TestT10_CustomCells (0.00s)
+--- PASS: TestT11_Cards (0.01s)
+--- PASS: TestT12_HostInfo (0.03s)
+--- PASS: TestFormInputsTrackPanelWidth (0.02s)
+ok  	gguix/apps/shirei	1.703s
+GGUIX_TESTS passed=13 failed=0 not_feasible=0

@@ -1,0 +1,5 @@
+[wl] connected; compositor+shm+xdg_wm_base bound, XRGB8888 ok
+[wl] window created; committed, awaiting first configure
+[wl] GPU skipped: no zwp_linux_dmabuf_v1
+[wl] first configure; first frame follows this dispatch
+[perf] 7 fps | produce 4620µs paint 3002µs (n=4)

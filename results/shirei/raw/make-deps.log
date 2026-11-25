@@ -1,0 +1,5 @@
+$ ['make', 'deps']
+(rc=0, 9.95s)
+go mod download
+go install go.hasen.dev/shirei/cmd/shirei_web@v0.10.0
+go install go.hasen.dev/shirei/cmd/shirei_bundle@v0.10.0

@@ -1,0 +1,2 @@
+Ctrl+Q sent with xdotool: the window disappeared at key-down (xdotool reported BadWindow on the key-up), no GGUIX window remained, and the process was left only as a zombie (exited, not reaped by the detached launcher shell).
+prefs.json after quit: {"theme":"system","sortBy":"id","sortDesc":false,"search":"","categories":null,"status":null,"selectedId":5,"view":"table","windowWidth":1280,"windowHeight":800}
