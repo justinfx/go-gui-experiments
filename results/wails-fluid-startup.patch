@@ -1,0 +1,55 @@
+diff --git a/v3/pkg/application/native_content_darwin.go b/v3/pkg/application/native_content_darwin.go
+index accd734b..611375bb 100644
+--- a/v3/pkg/application/native_content_darwin.go
++++ b/v3/pkg/application/native_content_darwin.go
+@@ -29,13 +29,18 @@ func (w *macosWebviewWindow) setContentSize(width, height int) {
+ 	objc.Send[struct{}](window, objc.RegisterName("setContentSize:"), nativeContentSize{float64(width), float64(height)})
+ }
+ 
+-// activationWait is how long a first window waits for the application to become active.
++// activationWait is how long a first window stays transparent, waiting for the
++// application to become active.
+ const activationWait = 500 * time.Millisecond
+ 
+ // showWhenActive orders a window in once the application is frontmost. A window of
+ // native content is ready long before a web page has loaded, so it can arrive while the
+ // application is still starting. It would then appear inactive, and change as it takes
+ // the keyboard: a different shadow and title bar, a moment after it opened.
++//
++// Waiting without a window does not work for an application started from a shell, as
++// macOS may not activate it until it has one. So the window is ordered in transparent,
++// and revealed once the application is active.
+ func (w *macosWebviewWindow) showWhenActive() {
+ 	show := func() {
+ 		// It may have gone, or been hidden, in the meantime.
+@@ -48,12 +53,29 @@ func (w *macosWebviewWindow) showWhenActive() {
+ 		return
+ 	}
+ 	go func() {
++		var alpha float64
++		if !InvokeSyncWithResult(func() bool {
++			if w.parent.isDestroyed() || w.parent.options.Hidden {
++				return false
++			}
++			window := objc.ID(uintptr(w.parent.NativeWindow()))
++			alpha = objc.Send[float64](window, objc.RegisterName("alphaValue"))
++			objc.Send[struct{}](window, objc.RegisterName("setAlphaValue:"), 0.0)
++			show()
++			return true
++		}) {
++			return
++		}
+ 		for start := time.Now(); time.Since(start) < activationWait; time.Sleep(5 * time.Millisecond) {
+ 			if InvokeSyncWithResult(applicationActive) {
+ 				break
+ 			}
+ 		}
+-		show()
++		InvokeSync(func() {
++			if !w.parent.isDestroyed() {
++				objc.Send[struct{}](objc.ID(uintptr(w.parent.NativeWindow())), objc.RegisterName("setAlphaValue:"), alpha)
++			}
++		})
+ 	}()
+ }
+ 

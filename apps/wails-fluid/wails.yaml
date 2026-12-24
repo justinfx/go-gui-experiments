@@ -1,0 +1,36 @@
+# yaml-language-server: $schema=https://v3.wails.io/schemas/wails.v3.json
+version: 3
+project:
+  name: wails-fluid
+  product_name: GGUIX-wails-fluid
+  identifier: com.gguix.wailsfluid
+  version: 0.1.0
+  binary_name: gguix-wails-fluid
+  company: GGUIX
+  description: GGUIX reference application in Wails FluidUI
+  copyright: © 2026, GGUIX
+  comments: GGUIX reference application
+  native: true
+  icon: build/appicon.png
+frontend:
+  disabled: true
+build:
+  output: bin
+dev:
+  watch: ['**/*.go', go.mod, go.sum, wails.yaml]
+darwin:
+  minimum_version: "13.0"
+  formats: [dmg]
+windows:
+  formats: [nsis]
+linux:
+  formats: [deb, rpm, archlinux, appimage]
+packages:
+  dmg:
+    background: build/darwin/dmg-background.png
+  deb:
+    maintainer: GGUIX <gguix@example.com>
+  rpm:
+    maintainer: GGUIX <gguix@example.com>
+  archlinux:
+    maintainer: GGUIX <gguix@example.com>

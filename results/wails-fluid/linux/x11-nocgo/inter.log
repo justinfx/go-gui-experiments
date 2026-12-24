@@ -1,0 +1,9 @@
+2026/12/24 04:06:39 FluidUI: software rendering: OpenGL; device="llvmpipe (LLVM 20.1.2, 128 bits)" verified=true
+
+(gguix-wails-fluid:23528): Gtk-WARNING **: 04:07:26.527: Failed to load '/tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks': Error opening file /tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks: No such file or directory
+
+(gguix-wails-fluid:23528): Gtk-WARNING **: 04:07:26.528: Failed to load '/tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks': Error opening file /tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks: No such file or directory
+
+(gguix-wails-fluid:23528): Gtk-WARNING **: 04:07:26.528: Failed to load '/tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks': Error opening file /tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks: No such file or directory
+
+(gguix-wails-fluid:23528): Gtk-WARNING **: 04:07:26.528: Failed to load '/tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks': Error opening file /tmp/xdgc.ZOs5nZ/gtk-3.0/bookmarks: No such file or directory

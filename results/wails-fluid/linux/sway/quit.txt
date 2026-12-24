@@ -1,0 +1,4 @@
+fresh: quit
+   open: GGUIX - Wails FluidUI
+dialog: quit
+menu: quit

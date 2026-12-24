@@ -1,0 +1,9 @@
+== LIBGL_ALWAYS_SOFTWARE=1
+2026/12/24 03:57:57 window "GGUIX - Wails FluidUI": hardware GPU required: software Mesa driver requested by environment; use --test-only-software only for explicit software tests
+exit 1
+== -u LIBGL_ALWAYS_SOFTWARE -u GALLIUM_DRIVER
+libEGL warning: DRI3 error: Could not get DRI3 device
+libEGL warning: Ensure your X server supports DRI3 to get accelerated rendering
+hardware GPU required, but OpenGL initialized software device "llvmpipe (LLVM 20.1.2, 128 bits)"; automatic software fallback is refused, so set WAILS_FLUIDUI_SOFTWARE=1 to allow it
+hardware GPU required, but OpenGL initialized software device "llvmpipe (LLVM 20.1.2, 128 bits)"; automatic software fallback is refused, so set WAILS_FLUIDUI_SOFTWARE=1 to allow it
+exit 1

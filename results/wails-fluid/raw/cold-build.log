@@ -1,0 +1,28 @@
+$ ['make', 'build']
+(rc=0, 21.68s)
+~/src/go_gui_experiments/.tools/bin/wails3 build
+Wails v3.2.0 › Build
+
+  build › darwin/arm64 (6 steps)
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ [2/6] Generate darwin assets                                           297ms
+  ✓ [1/6] Compile darwin/arm64                                             20.9s
+  ✓ [3/6] Assemble darwin/arm64 application                                 70ms
+  ✓ [4/6] Sign GGUIX-wails-fluid.app                                        96ms
+  ✓ [5/6] Publish GGUIX-wails-fluid.app                                     69ms
+  ✓ [6/6] Verify and collect final artifacts                                28ms
+
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓  build succeeded    21.2s  21.4s summed step time                      6 ran
+
+  Where time went  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                   other 21.4s
+
+  Output
+  ~/src/go_gui_experiments/apps/wails-fluid/.wails/build/default/darwin-arm64/artifacts/GGUIX-wails-fluid.app  app        96 B
+  ~/src/go_gui_experiments/apps/wails-fluid/.wails/build/default/darwin-arm64/signed/GGUIX-wails-fluid.app  app        96 B
+  ~/src/go_gui_experiments/apps/wails-fluid/bin/GGUIX-wails-fluid.app  app        96 B
+  ~/src/go_gui_experiments/apps/wails-fluid/.wails/build/default/darwin-arm64/artifacts/gguix-wails-fluid  binary    30.0 MiB
+

@@ -1,0 +1,5 @@
+$ ['make', 'deps']
+(rc=0, 0.77s)
+mkdir -p ~/src/go_gui_experiments/.tools/bin
+GOBIN=~/src/go_gui_experiments/.tools/bin go install github.com/wailsapp/wails/v3/cmd/wails3@v3.2.0
+go mod download

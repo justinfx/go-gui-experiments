@@ -214,7 +214,8 @@ class Measure:
         self.out_path = self.res / "metrics.json"
         self.m = json.loads(self.out_path.read_text()) if self.out_path.exists() else {}
         self.m["app"] = app_id
-        self.base = app_id.split("-")[0]
+        # wails-fluid is an app of its own, not a variant of wails: no frontend, and its own binary name.
+        self.base = app_id if app_id == "wails-fluid" else app_id.split("-")[0]
         self.bin = self.app / "bin" / f"gguix-{self.base}"
 
     def env(self, **extra):
@@ -531,7 +532,7 @@ def main():
     if a.skip_cross:
         steps = [s for s in steps if s != "cross"]
     # miqt-gotth has a web target (the GoTTH server); the other MIQT apps do not (audit B8).
-    if a.skip_web or (a.id.split("-")[0] == "miqt" and a.id != "miqt-gotth") or a.id.split("-")[0] == "mygo":
+    if a.skip_web or (a.id.split("-")[0] == "miqt" and a.id != "miqt-gotth") or a.id.split("-")[0] == "mygo" or a.id == "wails-fluid":
         steps = [s for s in steps if s != "web"]
     m.provenance()
     for s in steps:

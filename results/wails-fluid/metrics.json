@@ -1,0 +1,456 @@
+{
+  "app": "wails-fluid",
+  "artifacts": {
+    "bench": {
+      "binary": {
+        "mtime": "2026-12-24T05:51:53.030023+00:00",
+        "path": "apps/wails-fluid/bin/gguix-wails-fluid",
+        "sha256": "2af2a121b3ba2b75d3eeb76b9b0f0a5ca7ba9cc82b4cbb4cbbf028c59a8000eb",
+        "size": 31475392
+      },
+      "build": {
+        "rc": 0,
+        "secs": 0.21
+      }
+    },
+    "cold_build": {
+      "binary": {
+        "mtime": "2026-12-24T05:50:15.004759+00:00",
+        "path": "apps/wails-fluid/bin/gguix-wails-fluid",
+        "sha256": "2af2a121b3ba2b75d3eeb76b9b0f0a5ca7ba9cc82b4cbb4cbbf028c59a8000eb",
+        "size": 31475392
+      }
+    },
+    "idle_rss": {
+      "binary": {
+        "mtime": "2026-12-24T05:50:18.027022+00:00",
+        "path": "apps/wails-fluid/bin/gguix-wails-fluid",
+        "sha256": "2af2a121b3ba2b75d3eeb76b9b0f0a5ca7ba9cc82b4cbb4cbbf028c59a8000eb",
+        "size": 31475392
+      }
+    },
+    "incremental": {
+      "binary": {
+        "mtime": "2026-12-24T05:50:18.027022+00:00",
+        "path": "apps/wails-fluid/bin/gguix-wails-fluid",
+        "sha256": "2af2a121b3ba2b75d3eeb76b9b0f0a5ca7ba9cc82b4cbb4cbbf028c59a8000eb",
+        "size": 31475392
+      }
+    },
+    "sizes": {
+      "app_bundle": {
+        "files": 4,
+        "mtime": "2026-12-24T05:50:17.932552+00:00",
+        "path": "apps/wails-fluid/bin/GGUIX-wails-fluid.app",
+        "size_kb": 30840,
+        "tree_sha256": "4855e19bc8712fcbd28ce2fc32fd59e974b75de6d5e342b73f9622a8283d8c89"
+      },
+      "binary": {
+        "mtime": "2026-12-24T05:50:18.027022+00:00",
+        "path": "apps/wails-fluid/bin/gguix-wails-fluid",
+        "sha256": "2af2a121b3ba2b75d3eeb76b9b0f0a5ca7ba9cc82b4cbb4cbbf028c59a8000eb",
+        "size": 31475392
+      }
+    }
+  },
+  "bench": {
+    "errors": [],
+    "events_seen": [
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ],
+      [
+        "cards_scroll",
+        "done",
+        "export",
+        "jump",
+        "ready",
+        "scroll",
+        "search",
+        "sort"
+      ]
+    ],
+    "launch": "bin/gguix-wails-fluid (direct, after one make build)",
+    "memory": {
+      "peak_process_tree_mb": {
+        "max": 285.8,
+        "median": 281.5
+      },
+      "peak_total_mb": {
+        "max": 285.8,
+        "median": 281.5
+      },
+      "peak_webkit_mb": {
+        "max": 0.0,
+        "median": 0.0
+      }
+    },
+    "runs": 5,
+    "summary": {
+      "cards_scroll": {
+        "max_gap_ms": {
+          "max": 16.7,
+          "median": 16.4,
+          "min": 13.1,
+          "n": 5
+        },
+        "p95_gap_ms": {
+          "max": 8.3,
+          "median": 8.3,
+          "min": 8.3,
+          "n": 5
+        },
+        "placeholder_steps": {
+          "max": 8,
+          "median": 6,
+          "min": 5,
+          "n": 5
+        },
+        "switch_ms": {
+          "max": 126.4,
+          "median": 125.8,
+          "min": 123.1,
+          "n": 5
+        },
+        "total_ms": {
+          "max": 3403.2,
+          "median": 3402.8,
+          "min": 3398.9,
+          "n": 5
+        }
+      },
+      "export": {
+        "max_gap_ms": {
+          "max": 8.3,
+          "median": 8.1,
+          "min": 7.9,
+          "n": 5
+        },
+        "ms": {
+          "max": 508.7,
+          "median": 508.3,
+          "min": 506.2,
+          "n": 5
+        },
+        "p95_gap_ms": {
+          "max": 8.2,
+          "median": 7.8,
+          "min": 7.6,
+          "n": 5
+        },
+        "rows": {
+          "max": 49898,
+          "median": 49898,
+          "min": 49898,
+          "n": 5
+        }
+      },
+      "jump": {
+        "ms": {
+          "max": 83.1,
+          "median": 70.8,
+          "min": 67.6,
+          "n": 5
+        }
+      },
+      "ready": {
+        "ms": {
+          "max": 402.3,
+          "median": 393.9,
+          "min": 380.8,
+          "n": 5
+        }
+      },
+      "scroll": {
+        "max_gap_ms": {
+          "max": 20.7,
+          "median": 12.2,
+          "min": 10.8,
+          "n": 5
+        },
+        "p95_gap_ms": {
+          "max": 9.8,
+          "median": 9.5,
+          "min": 9.2,
+          "n": 5
+        },
+        "placeholder_steps": {
+          "max": 41,
+          "median": 40,
+          "min": 40,
+          "n": 5
+        },
+        "total_ms": {
+          "max": 3440.5,
+          "median": 3437.3,
+          "min": 3434.8,
+          "n": 5
+        }
+      },
+      "search": {
+        "ms": {
+          "max": 65.5,
+          "median": 64.6,
+          "min": 59.8,
+          "n": 5
+        },
+        "total": {
+          "max": 49898,
+          "median": 49898,
+          "min": 49898,
+          "n": 5
+        }
+      },
+      "sort": {
+        "ms": {
+          "max": 265.4,
+          "median": 263.4,
+          "min": 262.8,
+          "n": 5
+        }
+      }
+    }
+  },
+  "cgoprobe": {
+    "rc": 0,
+    "results": [
+      {
+        "reason": "builds and runs, export ends with: # checksum 5026ba86",
+        "result": "PASS",
+        "target": "desktop"
+      },
+      {
+        "reason": "build: ../../core/checksum_nocgo.go:8:9: undefined: cgoprobe_requires_cgo_but_cgo_is_unavailable_for_this_target",
+        "result": "FAIL",
+        "target": "desktop-nocgo"
+      },
+      {
+        "reason": "unsupported: FluidUI has no browser target",
+        "result": "FAIL",
+        "target": "web"
+      },
+      {
+        "reason": "unsupported: FluidUI has no browser target",
+        "result": "FAIL",
+        "target": "web-remote"
+      }
+    ],
+    "secs": 27.74
+  },
+  "cold_build": {
+    "rc": 0,
+    "secs": 21.68
+  },
+  "cross": {
+    "cross-linux": {
+      "rc": 0,
+      "secs": 1.68,
+      "status": "PASS",
+      "tail": "  Output\n  ~/src/go_gui_experiments/apps/wails-fluid/bin/gguix-wails-fluid  binary    32.5 MiB\n  ~/src/go_gui_experiments/apps/wails-fluid/.wails/build/default/linux-amd64/artifacts/gguix-wails-fluid  binary    32.5 MiB\n\n\u001b[92m\u001b[0m\n\u001b[92mNeed documentation? Run: \u001b[0m\u001b[94m\u001b]8;;https://v3.wails.io/getting-started/your-first-app/\u001b\\\u001b[4mwails3 docs\u001b[0m\u001b[94m\u001b]8;;\u001b\\\u001b[0m\n\u001b[31;107m\u001b[31;107m \u2665  \u001b[0m\u001b[0m \u001b[92m\u001b[92mIf Wails is useful to you or your company, please consider sponsoring the project: \u001b[94m\u001b]8;;https://github.com/sponsors/leaanthony\u001b\\\u001b[4mwails3 sponsor\u001b[0m\u001b[92m\u001b[94m\u001b]8;;\u001b\\\u001b[0m\u001b[92m\u001b[0m\u001b[0m\nmv bin/gguix-wails-fluid bin/gguix-wails-fluid-linux-amd64"
+    },
+    "cross-windows": {
+      "rc": 0,
+      "secs": 1.86,
+      "status": "PASS",
+      "tail": "  \u2713  build succeeded    1.8s                                               4 ran\n\n  Where time went  \u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\u2501\n                   other 1.8s\n\n  Output\n  ~/src/go_gui_experiments/apps/wails-fluid/bin/gguix-wails-fluid.exe  binary    33.7 MiB\n  ~/src/go_gui_experiments/apps/wails-fluid/.wails/build/default/windows-amd64/artifacts/gguix-wails-fluid.exe  binary    33.7 MiB"
+    }
+  },
+  "idle_rss": {
+    "process_tree_mb": 248.6,
+    "total_mb": 248.6,
+    "webkit_mb": 0.0
+  },
+  "incremental_build": {
+    "BuildMarker": {
+      "marker_changed": true,
+      "rc": 0,
+      "secs": 1.6
+    }
+  },
+  "loc": {
+    "app": "wails-fluid",
+    "build_tagged_files": 0,
+    "by_category": {
+      "bench": 27,
+      "shared": 2294,
+      "test": 460,
+      "web": 2
+    },
+    "by_category_language": {
+      "bench": {
+        "go": 27
+      },
+      "shared": {
+        "go": 2213,
+        "make": 45,
+        "yaml": 36
+      },
+      "test": {
+        "go": 460
+      },
+      "web": {
+        "make": 2
+      }
+    },
+    "by_language": {
+      "go": 2700,
+      "make": 47,
+      "yaml": 36
+    },
+    "custom_rendering_lines": 202,
+    "dual_target_overhead_lines": 2,
+    "dual_target_overhead_pct": 0.1,
+    "excluded_generated_lines": {},
+    "excluded_vendored_lines": {},
+    "files": 15,
+    "inline_marker_blocks": 1,
+    "longest_go_func": "view.go:formElement",
+    "longest_go_func_lines": 66
+  },
+  "plain_go_build_from_clean": {
+    "rc": 0,
+    "secs": 3.67,
+    "tail": "ld: warning: object file (/private/var/folders/9z/3z50t7mn65jbcyvvfz5r8mj80000gn/T/go-link-309072635/000044.o) was built for newer 'macOS' version (26.0) than being linked (11.0)\nld: warning: object file (/private/var/folders/9z/3z50t7mn65jbcyvvfz5r8mj80000gn/T/go-link-309072635/000045.o) was built for newer 'macOS' version (26.0) than being linked (11.0)\nld: warning: object file (/private/var/folders/9z/3z50t7mn65jbcyvvfz5r8mj80000gn/T/go-link-309072635/000046.o) was built for newer 'macOS' version (26.0) than being linked (11.0)\nld: warning: object file (/private/var/folders/9z/3z50t7mn65jbcyvvfz5r8mj80000gn/T/go-link-309072635/000047.o) was built for newer 'macOS' version (26.0) than being linked (11.0)\nld: warning: object file (/private/var/folders/9z/3z50t7mn65jbcyvvfz5r8mj80000gn/T/go-link-309072635/000048.o) was built for newer 'macOS' version (26.0) than being linked (11.0)\nld: warning: object file (/private/var/folders/9z/3z50t7mn65jbcyvvfz5r8mj80000gn/T/go-link-309072635/000049.o) was built for newer 'macOS' version (26.0) than being linked (11.0)"
+  },
+  "provenance": {
+    "app_tree": {
+      "files": 9497,
+      "sha256": "d0547eff0c14db5c7c21785527ccdb0e58f1c17cb320a4fa56c28275c7ca66c6"
+    },
+    "core_tree": {
+      "files": 47,
+      "sha256": "e03191fa53a931fb8764868a778207f2acd0738e199df5978d781ad608ab12b4"
+    },
+    "gguix_env_inherited": {},
+    "gguix_env_passed": {
+      "GGUIX_DPR": "2"
+    },
+    "gguix_env_scrubbed": [],
+    "recorded_at": "2026-12-24T05:51:52.090104+00:00"
+  },
+  "sizes": {
+    "app_bundle": "bin/GGUIX-wails-fluid.app",
+    "app_bundle_kb": 30840,
+    "binary_bytes": 31475392,
+    "bundle_error": "Invalid file",
+    "package": {
+      "rc": 0,
+      "secs": 14.24
+    }
+  },
+  "step_secs": {
+    "bench": 43.4,
+    "cgoprobe": 27.9,
+    "cold_build": 22.1,
+    "cross": 3.5,
+    "idle_rss": 7.1,
+    "incremental": 3.0,
+    "loc": 0.3,
+    "plain_build": 3.7,
+    "sizes": 14.3,
+    "tests": 19.2,
+    "toolchain": 0.8
+  },
+  "step_times": {
+    "bench": {
+      "end": "2026-12-24T05:52:36.195931+00:00",
+      "start": "2026-12-24T05:51:52.824734+00:00"
+    },
+    "cgoprobe": {
+      "end": "2026-12-24T05:51:27.160744+00:00",
+      "start": "2026-12-24T05:50:59.222287+00:00"
+    },
+    "cold_build": {
+      "end": "2026-12-24T05:50:15.023486+00:00",
+      "start": "2026-12-24T05:49:52.904510+00:00"
+    },
+    "cross": {
+      "end": "2026-12-24T05:51:30.701376+00:00",
+      "start": "2026-12-24T05:51:27.161042+00:00"
+    },
+    "idle_rss": {
+      "end": "2026-12-24T05:50:39.461868+00:00",
+      "start": "2026-12-24T05:50:32.321250+00:00"
+    },
+    "incremental": {
+      "end": "2026-12-24T05:50:18.045687+00:00",
+      "start": "2026-12-24T05:50:15.023828+00:00"
+    },
+    "loc": {
+      "end": "2026-12-24T05:51:31.003588+00:00",
+      "start": "2026-12-24T05:51:30.701689+00:00"
+    },
+    "plain_build": {
+      "end": "2026-12-24T05:49:52.904310+00:00",
+      "start": "2026-12-24T05:49:49.184951+00:00"
+    },
+    "sizes": {
+      "end": "2026-12-24T05:50:32.320933+00:00",
+      "start": "2026-12-24T05:50:18.046003+00:00"
+    },
+    "tests": {
+      "end": "2026-12-24T05:50:59.222012+00:00",
+      "start": "2026-12-24T05:50:39.979388+00:00"
+    },
+    "toolchain": {
+      "end": "2026-12-24T05:49:49.184722+00:00",
+      "start": "2026-12-24T05:49:48.416408+00:00"
+    }
+  },
+  "tests": {
+    "line": {
+      "failed": 0,
+      "not_feasible": 0,
+      "passed": 12
+    },
+    "rc": 0,
+    "secs": 19.24
+  },
+  "toolchain": {
+    "make_deps_warm": {
+      "rc": 0,
+      "secs": 0.77
+    }
+  },
+  "warm_noop_build": {
+    "rc": 0,
+    "secs": 0.19
+  }
+}

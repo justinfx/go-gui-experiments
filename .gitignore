@@ -20,6 +20,8 @@ fyne-cross/
 /apps/cogent*/cogent-fitcap
 
 # Dependencies
+/.tools/
+/apps/wails-fluid/.patched/
 node_modules/
 
 # OS and editor
@@ -31,3 +33,5 @@ node_modules/
 /apps/mygo*/mygo
 /apps/mygo*/mygoui
 __pycache__/
+/apps/wails-fluid/wails-fluid
+/results/wails-fluid/linux/**/dbus.log

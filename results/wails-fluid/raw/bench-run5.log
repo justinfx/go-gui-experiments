@@ -1,0 +1,13 @@
+2026/12/24 18:52:28 FluidUI: hardware: Metal; device="Apple M1 Max" verified=true
+2026-12-24 18:52:28.171 gguix-wails-fluid[12409:6888378] NSKeyBindingManager: Bad key binding selector for '^/' = 'noop'
+2026-12-24 18:52:28.171 gguix-wails-fluid[12409:6888378] NSKeyBindingManager: Bad key binding selector for '@' = 'noop'
+2026-12-24 18:52:28.171 gguix-wails-fluid[12409:6888378] NSKeyBindingManager: Bad key binding selector for '@' = 'noop'
+2026-12-24 18:52:28.171 gguix-wails-fluid[12409:6888378] NSKeyBindingManager: Bad key binding selector for '@' = 'noop'
+GGUIX_METRIC {"event":"ready","ms":385.4}
+GGUIX_METRIC {"event":"jump","ms":70.8}
+GGUIX_METRIC {"event":"scroll","max_gap_ms":12,"p95_gap_ms":9.8,"placeholder_steps":40,"total_ms":3440.5}
+GGUIX_METRIC {"event":"cards_scroll","max_gap_ms":16.7,"p95_gap_ms":8.3,"placeholder_steps":5,"switch_ms":123.1,"total_ms":3403.2}
+GGUIX_METRIC {"event":"sort","ms":265.4}
+GGUIX_METRIC {"event":"search","ms":64.6,"total":49898}
+GGUIX_METRIC {"event":"export","max_gap_ms":8.3,"ms":508.3,"p95_gap_ms":7.8,"rows":49898}
+GGUIX_METRIC {"event":"done"}

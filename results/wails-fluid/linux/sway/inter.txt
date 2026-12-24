@@ -1,0 +1,25 @@
+160 100 1280 800
+== row
+{"search":"","view":"table","selectedId":3,"windowWidth":1280,"windowHeight":800}
+== copy row
+clip: 3,SKU-0000003,Rugged Aluminum Wallet,Kitchen,1142.70,396,Active,5.0,false,,2025-12-03T14:22:00Z,Batteries not included. Batteries not included.
+== paste in search
+{"search":"steel","view":"table","selectedId":0,"windowWidth":1280,"windowHeight":800}
+== cards
+{"search":"steel","view":"cards","selectedId":0,"windowWidth":1280,"windowHeight":800}
+== export
+   GGUIX - Wails FluidUI
+   
+-rw-r--r-- 1 root root 31282 Dec 24 04:10 /tmp/out.csv
+	summary: 'Export complete'
+	body: '265 rows written'
+== dirty guard
+   GGUIX - Wails FluidUI
+   gguix-wails-fluid
+   GGUIX - Wails FluidUI
+{"search":"steel","view":"table","selectedId":51,"windowWidth":1280,"windowHeight":800}
+== menu
+== system dark
+== ctrl+q
+quit, exit 0
+wl_display_dispatch: Broken pipe

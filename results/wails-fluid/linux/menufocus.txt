@@ -1,0 +1,14 @@
+1 field focused, type a
+  X focus: GGUIX - Wails FluidUI  search: a
+2 open View, Escape, type b
+  X focus: GGUIX - Wails FluidUI  search: a
+3 click field, type c
+  X focus: GGUIX - Wails FluidUI  search: ac
+4 open View, choose Focus Search with the mouse, type d
+  popup 190x194
+  popups left: 0
+  X focus: GGUIX - Wails FluidUI  search: ac
+5 Ctrl+F, type e
+  X focus: GGUIX - Wails FluidUI  search: ac
+6 click field, type f
+  X focus: GGUIX - Wails FluidUI  search: acf

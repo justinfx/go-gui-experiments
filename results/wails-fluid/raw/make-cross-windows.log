@@ -1,0 +1,24 @@
+$ ['make', 'cross-windows']
+(rc=0, 1.86s)
+~/src/go_gui_experiments/.tools/bin/wails3 build --targets windows/amd64
+Wails v3.2.0 › Build
+
+  build › windows/amd64 (4 steps)
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓ [1/4] Generate windows assets                                          171ms
+  ✓ [2/4] Compile windows/amd64                                             1.5s
+  ✓ [3/4] Publish gguix-wails-fluid.exe                                     57ms
+  ✓ [4/4] Verify and collect final artifacts                                38ms
+
+  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+  ✓  build succeeded    1.8s                                               4 ran
+
+  Where time went  ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+                   other 1.8s
+
+  Output
+  ~/src/go_gui_experiments/apps/wails-fluid/bin/gguix-wails-fluid.exe  binary    33.7 MiB
+  ~/src/go_gui_experiments/apps/wails-fluid/.wails/build/default/windows-amd64/artifacts/gguix-wails-fluid.exe  binary    33.7 MiB
+

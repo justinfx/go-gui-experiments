@@ -1,0 +1,26 @@
+Non-compatible display server, exposing settings only.
+
+(xdg-desktop-portal-gtk:25587): xdg-desktop-portal-gtk-WARNING **: 04:10:16.143: error: Could not connect: No such file or directory
+
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.142: Failed to create RealtimeKit proxy: Could not connect: No such file or directory
+[W][01367.849316] pw.conf      | [          conf.c: 1031 try_load_conf()] can't load config client.conf: No such file or directory
+[E][01367.849354] pw.conf      | [          conf.c: 1060 pw_conf_load_conf_for_context()] can't load config client.conf: No such file or directory
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.152: Failed connect to PipeWire: Couldn't create PipeWire context
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.152: Choosing gnome.portal for org.freedesktop.impl.portal.Screenshot via the deprecated UseIn key
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.152: The preferred method to match portal implementations to desktop environments is to use the portals.conf(5) configuration file
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.154: Choosing gnome.portal for org.freedesktop.impl.portal.Background via the deprecated UseIn key
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.156: Choosing gnome.portal for org.freedesktop.impl.portal.Wallpaper via the deprecated UseIn key
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.159: Choosing gnome.portal for org.freedesktop.impl.portal.ScreenCast via the deprecated UseIn key
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.166: Choosing gnome.portal for org.freedesktop.impl.portal.RemoteDesktop via the deprecated UseIn key
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.167: Choosing gnome.portal for org.freedesktop.impl.portal.Clipboard via the deprecated UseIn key
+
+(/usr/libexec/xdg-desktop-portal:25599): xdg-desktop-portal-WARNING **: 04:10:17.168: Choosing gnome.portal for org.freedesktop.impl.portal.InputCapture via the deprecated UseIn key
