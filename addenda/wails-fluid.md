@@ -22,6 +22,10 @@ does it get to [MyGo native UI](mygo.md), one of the strongest desktop options t
 > for the browser from the same code. The other reservations are its age (first
 > released the day before this test, and its API may change) and Linux.
 >
+> **Update, 2026-12-27:** a Wails nightly includes the startup fix and a round of
+> performance work, and is now about as fast as MyGo. See
+> [Nightly update](#nightly-update-2026-12-27). Everything else on this page is about 3.2.0.
+>
 > **Stronger than Fyne and Cogent at:** time to ready (394 ms, with a startup
 > patch); peak memory (282 MB, against 513 MB for Cogent and 1,412 MB for
 > Fyne); default look (4 of 5 in the blind style pass, 5 from the author);
@@ -110,7 +114,8 @@ bundle was opened (about 700 ms in a small test app, which the patch did not
 change). Because its impact is narrow, the numbers above use a
 [small patch](../results/wails-fluid-startup.patch) that shows the window
 transparent first, so the wait ends quickly. It is reported to Wails, with the
-patch, as [wailsapp/wails#6790](https://github.com/wailsapp/wails/issues/6790).
+patch, as [wailsapp/wails#6790](https://github.com/wailsapp/wails/issues/6790), and has
+since been fixed (see the nightly update below).
 
 The style row is from the seventh blind pass (sixteen apps), where only MyGo
 native UI (5) placed above FluidUI, and NSGo tied it. All scores in the row are
@@ -133,6 +138,38 @@ switching."
 
 Two small flaws remain: the horizontal scrollbar covers part of the last
 visible row, and the "Unsaved changes" text sits under the form buttons.
+
+## Nightly update (2026-12-27)
+
+The startup fix reported from this test was merged into Wails, along with a large
+set of FluidUI performance changes ([wailsapp/wails#6810](https://github.com/wailsapp/wails/pull/6810)).
+The same app was built on `v3.3.0-nightly.20261226` with no code changes and no patch, and
+all 12 tests passed. macOS, median of five rounds, with the three apps taking turns:
+
+| | FluidUI 3.2.0 (patched) | FluidUI nightly | mygoui |
+|---|---|---|---|
+| Ready (ms) | 425 | 356 | **273** |
+| Jump to row 500k (ms) | 83 | 68 | 63 |
+| Table scroll, max frame gap (ms) | 12 | **8** | 12 |
+| Table scroll steps showing loading rows (of 200) | 45 | 25 | 25 |
+| Cards scroll steps showing loading rows (of 200) | 9 | 0 | 0 |
+| Switch to cards (ms) | 127 | 102 | **58** |
+| Sort (ms) | 263 | 254 | 253 |
+| Peak memory (MB) | 284 | **207** | 222 |
+
+**The big change is from 3.2.0 to the nightly.** Started from a terminal, 3.2.0 as released
+took about 950 ms to be ready (the patched column leaves that delay out), and the nightly
+takes about 360 ms. It also shows fewer loading rows while scrolling and uses less memory.
+
+**FluidUI and MyGo native UI are now about the same speed.** MyGo still starts and switches
+views slightly faster, by less than 100 ms, which is hard to notice.
+
+The nightly's first launch was slower (875 ms), and idle CPU showed no clear change.
+
+Linux was not retested. The pull request says that typing is still lost after the View menu
+is dismissed, and that builds without cgo no longer load WebKitGTK until a webview is
+needed. A nightly can still change, so the tables above stay on 3.2.0
+([raw data](../results/wails-fluid/nightly-20261226.json)).
 
 ## The three questions
 
@@ -195,7 +232,7 @@ these results: clearly ahead on memory, looks and ready time, level or close on
 most other timings, and behind on loading rows. Fyne and Cogent have been around
 longer, and both can add a browser build from the same UI code.
 
-**Against MyGo native UI,** the numbers favor MyGo: faster to start and to switch
+**Against MyGo native UI,** the 3.2.0 numbers favor MyGo: faster to start and to switch
 views, less memory, less code, and one UI for desktop and browser. MyGo is also
 young (v0.9.0 when tested, with no stated stability policy). What Wails has that MyGo does not is a
 web frontend that can be served to a browser, next to FluidUI, in one library.

@@ -1,0 +1,271 @@
+{
+ "date": "2026-12-27",
+ "rounds": 5,
+ "order": "alternating, values in run order",
+ "nightly": "v3.3.0-nightly.20261226, no patch",
+ "idle_cpu_pct_nightly": [
+  1.47,
+  0.33,
+  0.37
+ ],
+ "runs": {
+  "nightly": {
+   "ready.ms": [
+    875,
+    336,
+    350,
+    356,
+    372
+   ],
+   "jump.ms": [
+    109,
+    68,
+    62,
+    70,
+    51
+   ],
+   "scroll.max_gap_ms": [
+    11,
+    6,
+    10,
+    8,
+    6
+   ],
+   "scroll.placeholder_steps": [
+    25,
+    25,
+    25,
+    25,
+    25
+   ],
+   "cards_scroll.max_gap_ms": [
+    1,
+    7,
+    2,
+    3,
+    7
+   ],
+   "cards_scroll.switch_ms": [
+    101,
+    104,
+    102,
+    102,
+    121
+   ],
+   "cards_scroll.placeholder_steps": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sort.ms": [
+    254,
+    251,
+    256,
+    246,
+    255
+   ],
+   "search.ms": [
+    59,
+    60,
+    56,
+    51,
+    52
+   ],
+   "export.ms": [
+    500,
+    500,
+    508,
+    500,
+    508
+   ],
+   "export.max_gap_ms": [
+    2,
+    2,
+    2,
+    3,
+    0
+   ],
+   "peakMB": [
+    207,
+    205,
+    207,
+    208,
+    205
+   ]
+  },
+  "3.2.0+patch": {
+   "ready.ms": [
+    444,
+    392,
+    433,
+    390,
+    425
+   ],
+   "jump.ms": [
+    91,
+    75,
+    91,
+    78,
+    83
+   ],
+   "scroll.max_gap_ms": [
+    12,
+    11,
+    21,
+    12,
+    14
+   ],
+   "scroll.placeholder_steps": [
+    45,
+    48,
+    30,
+    49,
+    35
+   ],
+   "cards_scroll.max_gap_ms": [
+    13,
+    10,
+    11,
+    12,
+    21
+   ],
+   "cards_scroll.switch_ms": [
+    127,
+    128,
+    126,
+    127,
+    127
+   ],
+   "cards_scroll.placeholder_steps": [
+    9,
+    7,
+    6,
+    10,
+    10
+   ],
+   "sort.ms": [
+    272,
+    262,
+    262,
+    264,
+    263
+   ],
+   "search.ms": [
+    61,
+    64,
+    65,
+    67,
+    62
+   ],
+   "export.ms": [
+    508,
+    507,
+    509,
+    509,
+    509
+   ],
+   "export.max_gap_ms": [
+    8,
+    8,
+    8,
+    8,
+    8
+   ],
+   "peakMB": [
+    286,
+    283,
+    281,
+    286,
+    284
+   ]
+  },
+  "mygoui": {
+   "ready.ms": [
+    273,
+    249,
+    307,
+    261,
+    346
+   ],
+   "jump.ms": [
+    64,
+    59,
+    63,
+    69,
+    61
+   ],
+   "scroll.max_gap_ms": [
+    12,
+    18,
+    12,
+    13,
+    12
+   ],
+   "scroll.placeholder_steps": [
+    25,
+    25,
+    25,
+    23,
+    22
+   ],
+   "cards_scroll.max_gap_ms": [
+    5,
+    5,
+    5,
+    5,
+    5
+   ],
+   "cards_scroll.switch_ms": [
+    52,
+    60,
+    58,
+    58,
+    61
+   ],
+   "cards_scroll.placeholder_steps": [
+    0,
+    0,
+    0,
+    0,
+    0
+   ],
+   "sort.ms": [
+    258,
+    253,
+    253,
+    240,
+    253
+   ],
+   "search.ms": [
+    54,
+    53,
+    52,
+    61,
+    52
+   ],
+   "export.ms": [
+    500,
+    500,
+    500,
+    500,
+    500
+   ],
+   "export.max_gap_ms": [
+    1,
+    0,
+    0,
+    1,
+    1
+   ],
+   "peakMB": [
+    223,
+    222,
+    222,
+    223,
+    220
+   ]
+  }
+ }
+}
